@@ -47,5 +47,6 @@
 | user_id | int | FK (references users.id), not null |
 |post_id | int | FK (references posts.id), not null |
 | content | varchar | not null |
+| likes | int | |
 |created_at | date_time | |
 |updated_at | date_time | |

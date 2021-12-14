@@ -12,59 +12,59 @@
 
 
 
-# ***Replace default favicon File***
+# Replace default favicon File
 
 
-### **User Story**
+### User Story
 
 
 * As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 
 
-**Acceptance Criteria**
+### Acceptance Criteria
 
 
 - [ ] Favicon has been updated from the default icon provided by the project starter.
 
 
-# ***Deploy for the first time***
+# Deploy for the first time
 
 
-### **User Story**
+### User Story
 
 
 * As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
 
 
-### **Acceptance Criteria**
+### Acceptance Criteria
 
 
 - [ ] The cloned starter app has been deployed to Heroku.
 
 
 
-# ***Create About Links on the Home Page***
+# Create About Links on the Home Page
 
 
 
-### **User Story**
+### User Story
 
 
 * As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
 
 
-### **Acceptance Criteria**
+### Acceptance Criteria
 
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
-# ***Sign Up Functionality***
+# Sign Up Functionality
 
-### **User Story**
+### User Story
 
 * As a User, I want to create an account so I can use the website. 
 
-### **Acceptance Criteria**
+### Acceptance Criteria
 
 * On Splash Page there is a signup button
 * After clicking signup you get redirected to a signup form

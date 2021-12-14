@@ -18,6 +18,7 @@
 | id | int | PK |
 | user_id | int | FK(references users.id), not null|
 |content| varchar | |
+| image_url | varchar | |
 |created_at | date_time |  | 
 |updated_at | date_time | |
 

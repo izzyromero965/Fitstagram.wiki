@@ -1,5 +1,5 @@
 # Splash Page:
-![](https://flic.kr/p/2mQEobg)
+https://flic.kr/p/2mQEobg
 
 # Home Page:
 https://flic.kr/p/2mQHGmX

@@ -4,8 +4,7 @@
 | column name | column type | constraints |
 | ------------|-------------|-------------|
 | id | int | PK |
-| first_name | varchar(50) | not null |
-| last_name | varchar(50) | not null |
+| nick_name | varchar(50) | not null |
 | username | varchar(100) | not null, unique |
 | email | varchar(100) | not null, unique |
 | profile_image_url | varchar |  |
